@@ -150,7 +150,7 @@ The full format specification is in [`spec.md`](./spec.md).
 
 - **[StyleRef](https://styleref.io)** — Visual builder for STYLE.md files. Define your style with structured blocks, extract from images or documents, and export as STYLE.md. Created and maintained by the authors of this format.
 
-Building a tool that reads or writes STYLE.md? [Open an issue](https://github.com/StyleRef/style-md/issues) or [email us](mailto:hello@styleref.io) to be listed here.
+Building a tool that reads or writes STYLE.md? [Open an issue](https://github.com/StyleRef/style.md/issues) or [email us](mailto:support@styleref.io) to be listed here.
 
 ## License
 
